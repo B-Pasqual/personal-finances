@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Tests/">
+    <Project Path="src/Tests/PersonalFinances.Tests/PersonalFinances.Tests.csproj" />
+  </Folder>
+  <Folder Name="/src/Web/">
+    <Project Path="src/Web/PersonalFinances.Web/PersonalFinances.Web.Client/PersonalFinances.Web.Client.csproj" />
+    <Project Path="src/Web/PersonalFinances.Web/PersonalFinances.Web/PersonalFinances.Web.csproj" />
+  </Folder>
+</Solution>
